@@ -2,6 +2,10 @@
 
 I build and test AI workflows that show what they did and stop when the evidence is missing. Independent work at Petit Lapin Trading Ltd. · Calgary, Canada.
 
+**[Petit Lapin Labs technical site](https://petitlapinlabs.github.io/)** · Installation guides, integration evidence and independent research.
+
+**[Native NVIDIA NeMo Relay cognitive-security pilot](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/native-nemo-relay-cognitive-security-pilot/experiments/native-nemo-relay-cognitive-security-pilot)** · 138/138 independently reproduced tests; five matched synthetic episodes, 10/15 scripted stale effects with fixed rotation versus 0/15 under the adaptive policy, with 10/10 legitimate effects in both. Local research fixture, not NVIDIA adoption or production security.
+
 1. **[Work Receipts](https://github.com/PetitLapinLabs/work-receipts)** — A buyer reruns an agreed check. The demo accepts 35, rejects 36 with the same citation, and counts acceptance once. Run `python -B demo_buyer.py`.
 2. **[CF-KYA Refund Sandbox](https://github.com/PetitLapinLabs/cf-kya-refund-sandbox)** — A mock provider records a refund and times out. The workflow finds the original refund without sending another. Run `python -B demo.py`.
 3. **[Petit Lapin MCP](https://github.com/PetitLapinLabs/petit-lapin-mcp)** — Two local tools flag counterevidence and check declared scope. They advise; they don't authorize actions.

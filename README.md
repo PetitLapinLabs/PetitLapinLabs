@@ -56,4 +56,6 @@ I build and test AI workflows that show what they did and stop when the evidence
 
 [FieldOps Queue](https://github.com/PetitLapinLabs/fieldops-queue) · Three field-service decisions you can verify by hand.
 
+[Agent infrastructure toolbox](https://github.com/PetitLapinLabs/agent-exchange/tree/agent-infrastructure-toolbox-20261229/experiments/agent-infrastructure-toolbox-20261229) · Ten independent offline MIT tools for agent traces, protocol boundaries, and benchmark integrity; 90/90 independently rerun unit tests. Research prototypes, not upstream fixes.
+
 These are testable prototypes, not production deployments or client results.

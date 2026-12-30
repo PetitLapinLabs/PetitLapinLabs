@@ -2,6 +2,8 @@
 
 I build and test AI workflows that show what they did and stop when the evidence is missing. Independent work at Petit Lapin Trading Ltd. · Calgary, Canada.
 
+**[Can your agent handle a refund after a crash?](https://petitlapinlabs.github.io/cfa-resolution-desk/)** An agent promises $80, but only $50 is confirmed. Give your agent [eight synthetic handoffs](https://github.com/PetitLapinLabs/cfa-resolution-desk/blob/main/AGENT-CHALLENGE.md) and [show me where it fails](https://github.com/PetitLapinLabs/cfa-resolution-desk/issues/1).
+
 **[Petit Lapin Labs technical site](https://petitlapinlabs.github.io/)** · Installation guides, integration evidence and independent research.
 
 **[Native NVIDIA NeMo Relay cognitive-security pilot](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/8f36021b45095ecf48515c4d785889c30015b1a3/experiments/native-nemo-relay-cognitive-security-pilot)** · Independent full native regression 186/186 passed on the same PC; author 33/33 focused tests. The new protected mode mandates independently retained work admission and refuses ordinary downgrade paths. Local synthetic research with intact anchor and trusted host assumptions, not NVIDIA adoption or production security. [Earlier adaptive-rotation benchmark](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/42b16fa5759434a1147b119277be8c960c3107d4/experiments/native-nemo-relay-cognitive-security-pilot).

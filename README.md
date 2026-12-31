@@ -5,9 +5,9 @@ Open to research operations, AI evaluation and applied product roles in Calgary 
 
 ## An agent scores 8/9. Would you let it issue refunds?
 
-I wouldn't decide from that score. In my [Blindspot experiment](https://github.com/PetitLapinLabs/cfa-blindspot), an agent that puts everything on hold gets **7/9**. A second policy gets **8/9** and closes a case where the refund method doesn't match the agreement.
+In my [Blindspot experiment](https://github.com/PetitLapinLabs/cfa-blindspot), an agent that puts everything on hold gets **7/9**. A second policy gets **8/9** and closes a case where the refund method doesn't match the agreement.
 
-The interesting question is whether the agent could have known. Show only the confirmed amount and status, and two different outcomes look identical. A better prompt can't recover a fact that isn't there.
+[The ninth case](https://github.com/PetitLapinLabs/PetitLapinLabs/blob/main/case-studies/the-ninth-case.md) is the story of what our first test missed. Two refunds can look identical to an agent and require opposite decisions. A better prompt can't recover a fact that isn't there.
 
 **[Try the grader](https://petitlapinlabs.github.io/cfa-blindspot/)** · [Run the controls](https://github.com/PetitLapinLabs/cfa-blindspot/blob/main/EXPERIMENT.md) · [Inspect the search algorithm](https://github.com/PetitLapinLabs/cfa-blindspot/blob/main/core.js)
 

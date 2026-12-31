@@ -3,6 +3,14 @@
 **Agent evaluation & reliability** · Petit Lapin Labs · Calgary, Canada  
 Open to research operations, AI evaluation and applied product roles in Calgary or remotely in Canada. [Contact me on LinkedIn](https://www.linkedin.com/in/kenneth-shank-56b838445/)
 
+## What broke?
+
+**[Open the Problem Desk](https://github.com/PetitLapinLabs/problem-desk)** · [Submit a small example](https://github.com/PetitLapinLabs/problem-desk/issues/new?template=problem.md)
+
+- **A cancelled order shipped.** [Check the refund and the warehouse](https://petitlapinlabs.github.io/cfa-closeout/) in one place. [Source and tests](https://github.com/PetitLapinLabs/cfa-closeout)
+- **An order ID changed or disappeared.** Check [Excel](https://github.com/PetitLapinLabs/problem-desk/blob/main/cases/excel-import.md), [Google Sheets](https://github.com/PetitLapinLabs/problem-desk/blob/main/cases/sheets-query.md) or [JSON](https://github.com/PetitLapinLabs/problem-desk/blob/main/cases/json-ids.md).
+- **A diff looks wrong.** Separate [line endings](https://github.com/PetitLapinLabs/problem-desk/blob/main/cases/git-newlines.md) from real edits, or compare [VS Code's two replace tools](https://github.com/PetitLapinLabs/problem-desk/blob/main/cases/vscode-replace.md).
+
 ## An agent scores 8/9. Would you let it issue refunds?
 
 In my [Blindspot experiment](https://github.com/PetitLapinLabs/cfa-blindspot), an agent that puts everything on hold gets **7/9**. A second policy gets **8/9** and closes a case where the refund method doesn't match the agreement.

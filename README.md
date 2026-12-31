@@ -1,63 +1,30 @@
 # Kenneth Shank
 
-I build and test AI workflows that show what they did and stop when the evidence is missing. Independent work at Petit Lapin Trading Ltd. · Calgary, Canada.
+**Agent evaluation & reliability** · Petit Lapin Labs · Calgary, Canada  
+Open to research operations, AI evaluation and applied product roles in Calgary or remotely in Canada. [Contact me on LinkedIn](https://www.linkedin.com/in/kenneth-shank-56b838445/)
 
-**[Can your agent handle a refund after a crash?](https://petitlapinlabs.github.io/cfa-resolution-desk/)** An agent promises $80, but only $50 is confirmed. Give your agent [eight synthetic handoffs](https://github.com/PetitLapinLabs/cfa-resolution-desk/blob/main/AGENT-CHALLENGE.md) and [show me where it fails](https://github.com/PetitLapinLabs/cfa-resolution-desk/issues/1).
+## An agent scores 8/9. Would you let it issue refunds?
 
-**[Petit Lapin Labs technical site](https://petitlapinlabs.github.io/)** · Installation guides, integration evidence and independent research.
+I wouldn't decide from that score. In my [Blindspot experiment](https://github.com/PetitLapinLabs/cfa-blindspot), an agent that puts everything on hold gets **7/9**. A second policy gets **8/9** and closes a case where the refund method doesn't match the agreement.
 
-**[Native NVIDIA NeMo Relay cognitive-security pilot](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/8f36021b45095ecf48515c4d785889c30015b1a3/experiments/native-nemo-relay-cognitive-security-pilot)** · Independent full native regression 186/186 passed on the same PC; author 33/33 focused tests. The new protected mode mandates independently retained work admission and refuses ordinary downgrade paths. Local synthetic research with intact anchor and trusted host assumptions, not NVIDIA adoption or production security. [Earlier adaptive-rotation benchmark](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/42b16fa5759434a1147b119277be8c960c3107d4/experiments/native-nemo-relay-cognitive-security-pilot).
+The interesting question is whether the agent could have known. Show only the confirmed amount and status, and two different outcomes look identical. A better prompt can't recover a fact that isn't there.
 
-1. **[Work Receipts](https://github.com/PetitLapinLabs/work-receipts)** — A buyer reruns an agreed check. The demo accepts 35, rejects 36 with the same citation, and counts acceptance once. Run `python -B demo_buyer.py`.
-2. **[CF-KYA Refund Sandbox](https://github.com/PetitLapinLabs/cf-kya-refund-sandbox)** — A mock provider records a refund and times out. The workflow finds the original refund without sending another. Run `python -B demo.py`.
-3. **[Petit Lapin MCP](https://github.com/PetitLapinLabs/petit-lapin-mcp)** — Two local tools flag counterevidence and check declared scope. They advise; they don't authorize actions.
+**[Try the grader](https://petitlapinlabs.github.io/cfa-blindspot/)** · [Run the controls](https://github.com/PetitLapinLabs/cfa-blindspot/blob/main/EXPERIMENT.md) · [Inspect the search algorithm](https://github.com/PetitLapinLabs/cfa-blindspot/blob/main/core.js)
 
-4. **[MCP Manifest Lock](https://github.com/PetitLapinLabs/petit-lapin-mcp/tree/manifest-lock-pilot/experiments/manifest-lock)** — Detects changes to reviewed MCP tool definitions and server identity. 16 local tests passed; proof-of-concept only.
+These are scripted controls in a synthetic exercise, not scores from a model benchmark.
 
-5. **[Dynamic Key Broker](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/dynamic-key-broker-pilot/experiments/dynamic-key-broker)** — Short-lived, one-use decrypt permits, revocation and AES-GCM key rotation. 39 passing local tests; synthetic prototype.
+## Three questions I test
 
-6. **[Sovereign Work Envelope](https://github.com/PetitLapinLabs/agent-exchange/tree/sovereign-work-envelope-pilot/experiments/sovereign-work-envelope)** — Verifiable agent provenance survives an encryption-suite change, with independent signing roles and rollback checks. 28 passing local tests; no production security claim.
-7. **[Blind Work Transformation](https://github.com/PetitLapinLabs/agent-exchange/tree/blind-work-transform-pilot/experiments/blind-work-transform)** — Two separate proxy processes transform encrypted signed work; a third reconstructs the ciphertext from verifiable proofs. 15 passing PC tests using Rust/WASM n-PEP; synthetic research, not production security.
-8. **[Durable Epoch Checkpoint](https://github.com/PetitLapinLabs/agent-exchange/tree/durable-epoch-checkpoint-pilot/experiments/durable-epoch-checkpoint)** — Owner-authorized quorum certificates and persistent vote/ancestry locks; 9 PC tests and 108 one-epoch assignments with no conflicts under the stated fault assumptions. Safety research, not full consensus.
-9. **[Proof-Gated Epoch](https://github.com/PetitLapinLabs/agent-exchange/tree/proof-gated-epoch-pilot/experiments/proof-gated-epoch)** — Validators independently reconstruct ciphertext from real cryptographic proofs before voting; even a raw signed quorum on fabricated evidence is rejected. 32 combined PC tests; one-transition research.
-10. **[Multi-Epoch Proof Chain](https://github.com/PetitLapinLabs/agent-exchange/tree/multi-epoch-chain-pilot/experiments/multi-epoch-chain)** — One encrypted signed artifact undergoes three successive blind key changes; each transition must pass real proof verification and owner-authorized quorum checks. 33 combined PC tests; synthetic trusted setup, not production security.
-11. **[Verified Recipient Shares](https://github.com/PetitLapinLabs/agent-exchange/tree/verified-recipient-shares-pilot/experiments/verified-recipient-shares)** — Verifies the actual key-share scalar as well as the ciphertext transformation against the same individual factor commitments; source and recipient private deliveries remain separate. 29 new tests, 62 combined PC tests; synthetic trust model.
-12. **[Verified Epoch Chain](https://github.com/PetitLapinLabs/agent-exchange/tree/verified-epoch-chain-pilot/experiments/verified-epoch-chain)** — Integrates actual individual-factor and key-share verification with three durable quorum-certified rekeys. A valid public history does not excuse a substituted recipient share. 63 combined PC tests; synthetic research.
-13. **[Sealed Share Relay](https://github.com/PetitLapinLabs/agent-exchange/tree/sealed-share-relay-pilot/experiments/sealed-share-relay)** — Four custodians exchange encrypted shares and verified blind transformation proofs, while the coordinator receives no plaintext share or endpoint private key. 14 new tests, 77 combined PC tests; process separation is not hardened custody.
-14. **[Sealed Provisioning](https://github.com/PetitLapinLabs/agent-exchange/tree/sealed-provisioning-pilot/experiments/sealed-provisioning)** — Six custody processes separate owner signing and initial key provisioning from the coordinating relay. All material travels in role-bound authenticated ciphertexts; 23 new tests, 100 combined PC tests. Synthetic process boundary only.
-15. **[Certified Provisioning](https://github.com/PetitLapinLabs/agent-exchange/tree/certified-provisioning-pilot/experiments/certified-provisioning)** — Ten child processes; four independent validators reconstruct blind transformation evidence and commit local vote locks before three signatures gate honest recipient opening. 38/38 PC tests; not malicious-recipient or production security.
-16. **[Certified Key Release](https://github.com/PetitLapinLabs/agent-exchange/tree/certified-key-release-pilot/experiments/certified-key-release)** — Both proxy processes withhold target key shares until independently verifying the exact certified transition; recipient derives only after both verified shares. 52/52 PC tests, including transport-versus-rejection checks. Conditional synthetic protocol, not production assurance.
-17. **[Symbolic Key Lifecycle](https://github.com/PetitLapinLabs/agent-exchange/tree/symbolic-key-lifecycle-pilot/experiments/symbolic-key-lifecycle)** — Independent enumeration, BigInt dynamic programming and inclusion-exclusion cross-check generation-refresh policies over 128 epochs. 13/13 PC tests; symbolic mathematics, not a cryptographic recovery protocol.
-18. **[Generation Authorization](https://github.com/PetitLapinLabs/agent-exchange/tree/generation-authorization-pilot/experiments/generation-authorization)** — Two new public registrations and actual proof-of-possession signatures bind each authenticated generation to its prior quorum checkpoint. 15/15 PC tests including 32 generations; enrollment control plane, not secret recovery.
-19. **[Generation-bound Release](https://github.com/PetitLapinLabs/agent-exchange/tree/generation-bound-release-pilot/experiments/generation-bound-release)** — Five stable generation custodians govern two full certified encrypted work episodes, each with ten independent work custodians and actual share gating. 20/20 PC tests; trusted local synthetic fixture.
+| Question | Experiment | What to look for |
+| --- | --- | --- |
+| What did we promise? | [Resolution Desk](https://petitlapinlabs.github.io/cfa-resolution-desk/) | C$50 is confirmed against C$80 promised. Who owns the remaining C$30 when the agent disappears? |
+| What was the agent allowed to do? | [CFA × NeMo Relay](https://github.com/PetitLapinLabs/Cognitive-Firewall-Aperture/tree/8f36021b45095ecf48515c4d785889c30015b1a3/experiments/native-nemo-relay-cognitive-security-pilot) | An approved tool call changes before execution. Test the final arguments against the original authority. |
+| What actually happened? | [CF-KYA refund sandbox](https://github.com/PetitLapinLabs/cf-kya-refund-sandbox) | The provider records a refund and times out. Recover the receipt without paying twice. |
 
-20. **[Portable Work Audit](https://github.com/PetitLapinLabs/agent-exchange/tree/portable-work-audit-pilot/experiments/portable-work-audit)** — Independently replay signed authorization and actual proof chains without decryption; 13/13 targeted tests and final 20/20 live regression (one intermittent prior transport failure documented).
-21. **[Exact Evidence Log](https://github.com/PetitLapinLabs/agent-exchange/tree/exact-evidence-log-pilot/experiments/exact-evidence-log)** — Commit exact evidence and anchor bytes, verify inclusion and append-only history against independently pinned heads; 12/12 tests, including 4,224 exhaustive mathematical cases.
+## How I work
 
-22. **[Durable Witnessed Exact Evidence](https://github.com/PetitLapinLabs/agent-exchange/tree/durable-witnessed-exact-evidence-pilot/experiments/durable-witnessed-exact-evidence)** — Four durable witness stores independently replay exact evidence and append proofs; three votes certify a head, with conflict refusal across reopen. 3/3 reviewed integration tests; synthetic parent-held keys.
+I turn ambiguous requirements into test cases, choose baselines and look for the result that would change my mind. I use AI coding tools for implementation. My focus is the experiment design, evidence review and the decision to ship or stop.
 
-23. **[Local Signing Custody](https://github.com/PetitLapinLabs/agent-exchange/tree/local-signing-custody-pilot/experiments/local-signing-custody)** — Five local processes retain distinct ephemeral signing keys; actual evidence replay, durable vote-lock reopen, certified append and fail-closed transport. 3/3 reviewed integration tests; no crash key recovery or remote independence.
+One decision I’m glad I made: [keeping a forecasting model out of deployment](https://github.com/PetitLapinLabs/PetitLapinLabs/blob/main/case-studies/lenny-paper-evaluation.md) when it failed to beat the simpler benchmark.
 
-24. **[Authenticated Roster Transition](https://github.com/PetitLapinLabs/agent-exchange/tree/roster-transition-pilot/experiments/roster-transition)** — Old and new 3-of-4 thresholds rotate independently enrolled witness keys; append and rotation share durable vote locks. 14/14 reviewed PC tests. Standalone synthetic model, not private-key recovery.
-
-25. **[Rotating Evidence Log](https://github.com/PetitLapinLabs/agent-exchange/tree/rotating-evidence-log-pilot/experiments/rotating-evidence-log)** — Actual encrypted-work audit histories survive a dual-quorum witness handoff; every signer replays exact evidence before shared durable voting. 4/4 independently reviewed integration tests. Same-host research only.
-
-26. **[Confidential Treasury Settlement](https://github.com/PetitLapinLabs/agent-exchange/tree/confidential-treasury-settlement-pilot/experiments/confidential-treasury-settlement)** — Signed spending mandates, independently accepted encrypted-work evidence, durable budget conservation and uncertain-payment reconciliation. 12/12 reviewed PC tests; synthetic ledger only.
-
-27. **[Agent Work MCP](https://github.com/PetitLapinLabs/agent-exchange/tree/agent-work-mcp-pilot/experiments/agent-work-mcp)** — A runnable buyer-side MCP tool using the official SDK to verify encrypted-work evidence against an independently supplied anchor. Real local client/server integration passed twice, including a clean locked dependency install; no authority or payment authorization.
-
-    [Verified installation package](https://github.com/PetitLapinLabs/agent-exchange/blob/agent-work-package-pilot/experiments/PACKAGING_VALIDATION.md) · Exact 14-file release archive, pinned dependencies and clean installed client test; registry registration pending.
-
-28. **[INAM Delivery Interoperability](https://github.com/PetitLapinLabs/agent-exchange/tree/inam-delivery-interop-pilot/experiments/inam-delivery-interop)** — Independently reproduces three published INAM signed-delivery vectors; separates byte evidence from explicit local acceptance criteria. 15/15 reviewed offline tests, no dependencies or payments.
-
-**[Seven-hour research map](https://github.com/PetitLapinLabs/agent-exchange/blob/local-signing-custody-pilot/experiments/RESEARCH_MAP.md)** — Sixteen verified research milestones, end-to-end architecture, mathematical assumptions, reproducibility guide, limitations and next experiments.
-
-[Official MCP SDK fork: host review integration](https://github.com/PetitLapinLabs/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
-
-[Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
-
-[FieldOps Queue](https://github.com/PetitLapinLabs/fieldops-queue) · Three field-service decisions you can verify by hand.
-
-[Agent infrastructure toolbox](https://github.com/PetitLapinLabs/agent-exchange/tree/agent-infrastructure-toolbox-20261229/experiments/agent-infrastructure-toolbox-20261229) · Ten independent offline MIT tools for agent traces, protocol boundaries, and benchmark integrity; 90/90 independently rerun unit tests. Research prototypes, not upstream fixes.
-
-These are testable prototypes, not production deployments or client results.
+[Research index](https://github.com/PetitLapinLabs/PetitLapinLabs/blob/main/RESEARCH-INDEX.md) · [Technical site](https://petitlapinlabs.github.io/) · [Work Receipts](https://github.com/PetitLapinLabs/work-receipts)
